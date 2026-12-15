@@ -185,6 +185,6 @@
     "esbuild@0.28.2": true,
     "fsevents@2.3.3": true,
     "unrs-resolver@1.12.2": true,
-    "cypress@15.21.1": true
+    "cypress@15.21.2": true
   }
 }
